@@ -1,4 +1,4 @@
-FROM jetpackio/devbox:0.17.2@sha256:e7076042a6f58003e7e306691949912415387d286c879a917f0994d92d323698
+FROM jetpackio/devbox:0.21.0@sha256:d70ee532719c2db3ba6e420e054d96db4c8d5ebc63bb6ce311d46a062c82b8f3
 
 # Installing your devbox project
 WORKDIR /code
